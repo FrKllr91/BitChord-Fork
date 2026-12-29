@@ -153,7 +153,7 @@ BitChord is an independent, community-driven third-party audio player and client
 <div align="center">
 
 <h1><a id="license"></a>License</h1>
-BPM/Key metadata powered by GetSongBPM (https://getsongbpm.com/)
+BPM/Key metadata powered by [GetSongBPM](https://getsongbpm.com/)
 
 This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. See the [LICENSE](LICENSE) file for details.
 
